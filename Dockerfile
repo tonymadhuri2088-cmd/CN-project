@@ -1,6 +1,6 @@
 # NetWing web UI. Read-only public demo by default: it cannot start runs and never reads an API key.
 # The Kathara / Linux-namespace real labs need Linux + root and are NOT run in this container.
-FROM python:3.12-slim
+FROM python:3.15-slim
 
 ENV PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1 PIP_NO_CACHE_DIR=1 NETWING_READONLY=1
 WORKDIR /app
