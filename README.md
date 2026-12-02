@@ -73,6 +73,22 @@ diagnoses. Rules were first tuned on these suites, so later results come from **
 answered correctly 13% to 97%) and several honest negatives (strict claim validation, tiered claims). Read
 [the project history](docs/PROJECT_HISTORY.md) for the full story.
 
+## The two simulated networks
+Every simulator tool output is tagged `[SIMULATED]`. The small network is the default; the campus network adds a database and a file server for multi-fault scenarios.
+
+<p align="center"><img src="docs/images/topology.png" alt="Small network h1-r1-h2 and campus network with h2 web, h3 db, h4 files behind routers r1 and r2" width="720"></p>
+
+## Where NetWing fits in related work
+| Work | Focus | Gap NetWing targets |
+|---|---|---|
+| NIKA, [arXiv:2512.16381](https://arxiv.org/abs/2512.16381) | Benchmark arena for network troubleshooting agents | Scores the answer, not when the agent stops |
+| SADE, [arXiv:2605.04530](https://arxiv.org/abs/2605.04530) | Symptom-aware diagnostic escalation | Policy lives in the agent, not in auditable code |
+| FaulT-Bench, [arXiv:2608.27021](https://arxiv.org/abs/2608.27021) | Unreliable user tickets, over-diagnosis | Measures the problem; NetWing adds a stop rulebook |
+| Hè and Apostolaki, [arXiv:2607.22947](https://arxiv.org/abs/2607.22947) | Healthy controls, translate instead of reason | Complementary: NetWing keeps reasoning but audits stopping |
+
+## Project report
+A 12-page written report with figures is in [docs/report](docs/report/): [PDF](docs/report/NetWing_Project_Report.pdf) and [Word](docs/report/NetWing_Project_Report.docx).
+
 ## Quick start (Python 3.10+, no API key needed)
 ```bash
 pip install -e ".[dev]"
